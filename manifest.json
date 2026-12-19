@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.yoshkin-code.lexicon",
+  "name": "Lexicon Vocabulary",
+  "version": "1.0.0",
+  "author": "Yoshkin-Code",
+  "license": "MIT",
+  "description": "Save words from the Omarchy bar, search your vocabulary, track mentions by your AI assistant and request short explanations.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "Widget.qml" },
+  "barWidget": {
+    "displayName": "Lexicon Vocabulary",
+    "category": "Productivity",
+    "defaultSection": "centerEnd",
+    "allowMultiple": false
+  }
+}
